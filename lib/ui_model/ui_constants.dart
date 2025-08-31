@@ -1,0 +1,37 @@
+import 'package:flutter/material.dart';
+import 'package:flutter4_g3/ui_model/drawer_item.dart';
+
+List<DrawerItem> drawerItems = [
+  DrawerItem(index: 0,
+    title: 'Home',
+    icon: Icons.home,
+    route: Container(color: Colors.red[100]),
+  ),
+  DrawerItem(index: 1,
+    title: 'Notifications',
+    icon: Icons.notifications,
+    route: Container(color: Colors.blue[100]),
+  ),
+  DrawerItem(index: 2,
+    title: 'Inbox',
+    icon: Icons.inbox,
+    route: Container(color: Colors.amber[100]),
+  ),
+  DrawerItem(index: 3,
+    title: 'Profile',
+    icon: Icons.person,
+    route: Container(color: Colors.green[100]),
+  ),
+  DrawerItem(index:
+    4,
+    title: 'Settings',
+    icon: Icons.settings,
+    route: Container(color: Colors.deepPurple[100]),
+  ),
+  DrawerItem(index: 5,
+    title: 'Help',
+    icon: Icons.help,
+    route: Container(color: Colors.deepOrange[100]),
+  ),
+  DrawerItem(index:6,title: 'Sign Out', icon: Icons.exit_to_app, route: SizedBox()),
+];
